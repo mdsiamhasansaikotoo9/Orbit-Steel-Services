@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "Orbit Steel"
+version = "1.0.0"
+id = "artifacts/orbit-steel"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19494
+
+[services.development]
+run = "pnpm --filter @workspace/orbit-steel run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/orbit-steel", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/orbit-steel/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19494"
+BASE_PATH = "/"
