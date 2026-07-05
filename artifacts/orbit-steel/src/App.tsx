@@ -5,6 +5,10 @@ import { SiWhatsapp } from 'react-icons/si';
 
 import orbitLogo from '@assets/image_1783279173491.png';
 import sampleDesigns from '@assets/629077422_122121679953068934_7609717224407625675_n_1783280193778.jpg';
+import sample1 from '@assets/622372817_122120236839068934_3517249956957927798_n_1783280464728.jpg';
+import sample2 from '@assets/628203262_122121685587068934_956226222883194772_n_1783280515133.jpg';
+import sample3 from '@assets/629221924_122121685881068934_8419558761663712842_n_1783280515134.jpg';
+import sample4 from '@assets/626774440_122121450867068934_3353608719636182174_n_1783280515135.jpg';
 
 // Motion variants
 const fadeInUp: Variants = {
@@ -290,6 +294,34 @@ function App() {
               alt="Sample laser-cut metal panel designs — for reference only"
               className="w-full h-auto object-contain bg-white"
             />
+          </motion.div>
+
+          {/* Photo samples grid */}
+          <motion.div
+            variants={staggerContainer}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+            className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4"
+          >
+            {[
+              { src: sample1, alt: "Laser-cut perforated metal fence panels — sample" },
+              { src: sample2, alt: "Decorative laser-cut spiral staircase — sample" },
+              { src: sample3, alt: "Laser-cut stainless steel stair treads — sample" },
+              { src: sample4, alt: "Laser-cut ornamental metal gate panel — sample" },
+            ].map((img, idx) => (
+              <motion.div
+                key={idx}
+                variants={fadeInUp}
+                className="overflow-hidden border border-border/50 bg-card"
+              >
+                <img
+                  src={img.src}
+                  alt={img.alt}
+                  className="w-full h-72 object-cover transition-transform duration-500 hover:scale-105"
+                />
+              </motion.div>
+            ))}
           </motion.div>
         </div>
       </section>
