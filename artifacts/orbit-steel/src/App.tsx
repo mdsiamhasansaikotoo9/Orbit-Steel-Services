@@ -80,27 +80,19 @@ function App() {
       <section className="border-y border-border/50 bg-card/50 backdrop-blur-sm sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-4 lg:px-8 py-4">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-8 text-sm md:text-base">
-            <a 
-              href="tel:+8801714038082" 
-              className="flex items-center gap-3 hover:text-primary transition-colors group"
-            >
-              <div className="bg-primary/10 p-2 rounded-full group-hover:bg-primary/20 transition-colors">
+            <div className="flex items-center gap-3">
+              <div className="bg-primary/10 p-2 rounded-full">
                 <Phone className="w-4 h-4 text-primary" />
               </div>
               <span className="font-display tracking-widest text-lg">01714-038082</span>
-            </a>
+            </div>
             
-            <a 
-              href="https://wa.me/8801714038082" 
-              target="_blank"
-              rel="noreferrer"
-              className="flex items-center gap-3 hover:text-[#25D366] transition-colors group"
-            >
-              <div className="bg-[#25D366]/10 p-2 rounded-full group-hover:bg-[#25D366]/20 transition-colors">
+            <div className="flex items-center gap-3">
+              <div className="bg-[#25D366]/10 p-2 rounded-full">
                 <SiWhatsapp className="w-4 h-4 text-[#25D366]" />
               </div>
               <span className="font-display tracking-widest text-lg">01714-038082</span>
-            </a>
+            </div>
 
             <div className="flex items-center gap-3 text-muted-foreground max-w-md text-center md:text-right">
               <MapPin className="w-4 h-4 text-primary shrink-0" />
@@ -277,22 +269,14 @@ function App() {
           </div>
 
           <div className="flex flex-col gap-4 text-center md:text-right">
-            <a 
-              href="tel:+8801714038082"
-              className="text-2xl font-display tracking-widest font-bold hover:text-primary transition-colors inline-flex items-center gap-3 justify-center md:justify-end"
-            >
+            <div className="text-2xl font-display tracking-widest font-bold inline-flex items-center gap-3 justify-center md:justify-end">
               <Phone className="w-5 h-5 text-primary" />
               01714-038082
-            </a>
-            <a 
-              href="https://wa.me/8801714038082"
-              target="_blank"
-              rel="noreferrer"
-              className="text-lg font-display tracking-widest hover:text-[#25D366] transition-colors inline-flex items-center gap-3 justify-center md:justify-end text-muted-foreground"
-            >
+            </div>
+            <div className="text-lg font-display tracking-widest inline-flex items-center gap-3 justify-center md:justify-end text-muted-foreground">
               <SiWhatsapp className="w-4 h-4" />
-              WhatsApp
-            </a>
+              WhatsApp: 01714-038082
+            </div>
             <div className="flex items-start gap-3 mt-4 text-sm text-muted-foreground max-w-[250px]">
               <MapPin className="w-4 h-4 text-primary shrink-0 mt-0.5" />
               <span>Block-B, Plot 5 Road 4, Adabor, Mohammadpur, Dhaka-1207, Bangladesh</span>
