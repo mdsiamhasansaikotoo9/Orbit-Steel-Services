@@ -4,6 +4,7 @@ import { Phone, MapPin, Zap, Crosshair, Package, Shield, ChevronRight } from 'lu
 import { SiWhatsapp } from 'react-icons/si';
 
 import orbitLogo from '@assets/image_1783279173491.png';
+import sampleDesigns from '@assets/629077422_122121679953068934_7609717224407625675_n_1783280193778.jpg';
 
 // Motion variants
 const fadeInUp: Variants = {
@@ -251,7 +252,49 @@ function App() {
         </div>
       </section>
 
-      {/* 5. Footer */}
+      {/* 5. Sample Designs */}
+      <section className="py-32 px-4 lg:px-8 bg-noise">
+        <div className="max-w-7xl mx-auto">
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+            variants={fadeInUp}
+            className="mb-12"
+          >
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-border/50 pb-8 mb-4">
+              <div>
+                <h2 className="text-4xl md:text-6xl font-bold uppercase tracking-tight mb-3">Sample Designs</h2>
+                <p className="text-muted-foreground text-lg max-w-2xl">
+                  A reference of laser-cut pattern styles achievable on metal sheets. These are industry design samples — not our projects.
+                </p>
+              </div>
+              <div className="text-primary font-display tracking-widest text-xl opacity-50 shrink-0">
+                // SAMPLES
+              </div>
+            </div>
+            <p className="text-muted-foreground/60 text-sm italic">
+                For reference only. Contact us to discuss your custom design requirements.
+            </p>
+          </motion.div>
+
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+            variants={fadeInUp}
+            className="border border-border/50 overflow-hidden"
+          >
+            <img
+              src={sampleDesigns}
+              alt="Sample laser-cut metal panel designs — for reference only"
+              className="w-full h-auto object-contain bg-white"
+            />
+          </motion.div>
+        </div>
+      </section>
+
+      {/* 6. Footer */}
       <footer className="bg-background py-16 px-4 lg:px-8 border-t border-primary/20 relative overflow-hidden">
         {/* Subtle red glow from bottom */}
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-px shadow-[0_0_50px_10px_rgba(192,57,43,0.3)] pointer-events-none" />
